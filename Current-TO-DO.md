@@ -7,3 +7,5 @@ The tablet does not come up or display news when the player starts the game.
 The voice over and text does not display while solving the puzzle.  Code is written for this but not integrated.  Not sure how to display the text as it has to go behind to puzzle so can't be a GUI element.  Which means the text has to be drawn on a texture.
 
 The game does know when you beat a puzzle but does nothing except spam "you won" or something in the console.  It should play the undistorted VO.
+
+Scene switching to Malika's credits/intro are not implemented yet.
